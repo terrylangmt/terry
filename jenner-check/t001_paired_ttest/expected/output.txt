@@ -1,0 +1,26 @@
+
+  Obs  TScore_before  TScore_after
+    1            123           133
+    2            135           136
+    3            129           135
+    4            117           137
+    5            120           142
+    6            138           135
+    7            140           121
+    8            145           147
+    9            136           168
+   10            140           152
+   11            146           129
+   12            137           145
+
+                             The TTEST Procedure                              
+               Paired Difference:  TScore_before - TScore_after               
+
+       N      Mean   Std Dev   Std Err   Minimum   Maximum   t Value  Pr > |t|
+--------  --------  --------  --------  --------  --------  --------  --------
+      12   -6.1667   14.9535    4.3167  -32.0000   19.0000     -1.43    0.1809
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      11     -1.43    0.1809
+
