@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_paired_ttest",
+  "source_file": "Program 1.sas",
+  "source_blob_sha": "42f95083d3424d4861cd8c51038f3dfd982c9c4d",
+  "source_commit": "419169aa46b3006e2ec8e6b76b3a18b54750779e",
+  "notes": "Paired-samples t-test on before/after test scores using inline DATALINES (12 obs). Script is fully self-contained (no external data, no libnames, no hardcoded paths) -- copied byte-for-byte with only a trailing-newline difference. Exercises DATA step inline input, PROC PRINT, and PROC TTEST with ODS Graphics on/off."
+}
